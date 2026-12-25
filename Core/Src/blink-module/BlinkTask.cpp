@@ -1,6 +1,7 @@
 #include "BlinkTask.hpp"
 #include "blinkTask_cmd.hpp"
 #include "comTask.hpp"
+#include "debug.hpp"
 
 extern "C"{
     #include "stm32f446xx.h"
@@ -14,7 +15,7 @@ BlinkTask& BlinkTask::getInstance() {
 }
 
 Code BlinkTask::init() {
-    ComTask::getInstance().addReciver(cmd_queue, MY_PORT_NUM);
+    ComTask::getInstance().addReciver(cmd_queue, tlm_queue, MY_PORT_NUM);
 
     // GPIOA5
     GPIO_InitTypeDef Pin_5{};

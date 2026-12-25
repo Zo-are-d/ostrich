@@ -49,6 +49,8 @@ set(MX_Application_Src
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/com-module/comTask.hpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/ASCI_converter.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/ASCI_converter.hpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/debug.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/debug.hpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/rtable.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/rtable.hpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/helpers/port.hpp
