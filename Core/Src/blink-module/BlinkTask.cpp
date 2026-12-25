@@ -33,6 +33,7 @@ Code BlinkTask::publichTlm() {
 }
 
 Code BlinkTask::processTaskRotine() {
+    // DEBUG_PRINT("did it bro");
     HAL_GPIO_TogglePin(GPIOA , GPIO_PIN_5);
     return Code::OK;
 }

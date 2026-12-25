@@ -2,7 +2,7 @@
 import serial
 
 # Change this to your STM32 serial port
-PORT = "/dev/cu.usbmodem1103"
+PORT = "/dev/cu.usbmodem103"
 BAUD_RATE = 115200
 
 ser = serial.Serial(PORT, BAUD_RATE, timeout=1)
